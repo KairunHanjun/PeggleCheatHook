@@ -1,0 +1,26 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "PeggleHook", "PeggleHook\PeggleHook.vcxproj", "{8F5C930B-8E37-4469-A4FF-0BB97238DD7B}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "PeggleTrainer", "PeggleTrainer\PeggleTrainer.vcxproj", "{10907A68-370A-4868-942B-422CCC57423A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8F5C930B-8E37-4469-A4FF-0BB97238DD7B}.Debug|Win32.ActiveCfg = Debug|Win32
+		{8F5C930B-8E37-4469-A4FF-0BB97238DD7B}.Debug|Win32.Build.0 = Debug|Win32
+		{8F5C930B-8E37-4469-A4FF-0BB97238DD7B}.Release|Win32.ActiveCfg = Release|Win32
+		{8F5C930B-8E37-4469-A4FF-0BB97238DD7B}.Release|Win32.Build.0 = Release|Win32
+		{10907A68-370A-4868-942B-422CCC57423A}.Debug|Win32.ActiveCfg = Debug|Win32
+		{10907A68-370A-4868-942B-422CCC57423A}.Debug|Win32.Build.0 = Debug|Win32
+		{10907A68-370A-4868-942B-422CCC57423A}.Release|Win32.ActiveCfg = Release|Win32
+		{10907A68-370A-4868-942B-422CCC57423A}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
